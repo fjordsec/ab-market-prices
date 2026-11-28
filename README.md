@@ -1,6 +1,11 @@
 # Arena Breakout Mobile Live Market Prices
 
-Automated snapshots of Arena Breakout Mobile in-game market prices, updated every 6 hours.
+Automated snapshots of Arena Breakout Mobile in-game market prices (`4,660+` items), updated every 6 hours.
+
+## Direct Raw URLs
+- JSON: `https://raw.githubusercontent.com/fjordsec/ab-market-prices/main/live_prices.json`
+- CSV: `https://raw.githubusercontent.com/fjordsec/ab-market-prices/main/prices.csv`
+- Metadata: `https://raw.githubusercontent.com/fjordsec/ab-market-prices/main/meta.json`
 
 ## Files
 - `live_prices.json`: JSON object keyed by `item_id` containing `name`, `avg_price`, `real_avg_price`, `standard_price`, `on_the_shelf`, `min_price_scale`, `max_price_scale`, and `updated_at` (UTC ISO-8601).
@@ -23,3 +28,6 @@ Automated snapshots of Arena Breakout Mobile in-game market prices, updated ever
   }
 }
 ```
+
+## Disclaimer
+This is an unofficial, non-commercial community data feed and is not affiliated with, endorsed by, or connected to MoreFun Studios, Level Infinite, or Proxima Beta. All game names and trademarks belong to their respective owners.
